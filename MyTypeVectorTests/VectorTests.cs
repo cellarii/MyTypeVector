@@ -53,10 +53,10 @@ namespace MyTypeVector.Tests
         [TestMethod()]
         public void VectorProductTest()
         {
-            var result = Vector.VectorProduct(new Vector(10, 20, 30), new Vector(13, 5, 71));
+            var result = Vector.vectorProduct(new Vector(10, 20, 30), new Vector(13, 5, 71));
             Assert.AreEqual(new Vector(1270, -320, -210), result);
 
-            result = Vector.VectorProduct(new Vector(0, 0, 0), new Vector(0, 0, 0));
+            result = Vector.vectorProduct(new Vector(0, 0, 0), new Vector(0, 0, 0));
             Assert.AreEqual(new Vector(0, 0, 0), result);
         }
 

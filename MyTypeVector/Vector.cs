@@ -19,6 +19,11 @@ namespace MyTypeVector
             this.z = z;
         }
 
+        public override string ToString()
+        {
+            return $"({x}, {y}, {z})";
+        }
+
         public int getX()
         {
             return x;
@@ -44,6 +49,11 @@ namespace MyTypeVector
             return new Vector((a.x - b.x), (a.y - b.y), (a.z - b.z));
         }
 
+        public static Vector vectorProduct(Vector a, Vector b)
+        {
+            return new Vector((a.y * b.z - a.z * b.y), (a.z * b.x - a.x * b.z), (a.x * b.y - a.y * b.x));
+        }
+
         public static int operator *(Vector a, Vector b)
         {
             return ((a.x * b.x) + (a.y * b.y) + (a.z * b.z));
@@ -51,12 +61,7 @@ namespace MyTypeVector
 
         public double lengthVector()
         {
-            return Math.Sqrt(Math.Pow(this.x, 2)+ Math.Pow(this.y, 2)+ Math.Pow(this.z, 2));
-        }
-
-        public static Vector VectorProduct(Vector a, Vector b)
-        {
-            return new Vector((a.y * b.z - a.z * b.y), (a.z * b.x - a.x * b.z), (a.x * b.y - a.y * b.x));
+            return Math.Round(Math.Sqrt(Math.Pow(this.x, 2) + Math.Pow(this.y, 2) + Math.Pow(this.z, 2)), 2);
         }
 
         public override bool Equals(object? obj)
