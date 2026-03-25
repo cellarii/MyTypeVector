@@ -41,13 +41,13 @@ namespace MyTypeVector.Tests
         public void LengthVectorTest()
         {
             var result = new Vector(1, 2, 3).lengthVector();
-            Assert.AreEqual(Math.Sqrt(14), result);
+            Assert.AreEqual(Math.Round(Math.Sqrt(14), 2).ToString(), result.ToString());
 
             result = new Vector(-1, -2, -3).lengthVector();
-            Assert.AreEqual(Math.Sqrt(14), result);
+            Assert.AreEqual(Math.Round(Math.Sqrt(14), 2).ToString(), result.ToString());
 
             result = new Vector(0, 0, 0).lengthVector();
-            Assert.AreEqual(Math.Sqrt(0), result);
+            Assert.AreEqual(Math.Round(Math.Sqrt(0), 2).ToString(), result.ToString());
         }
 
         [TestMethod()]

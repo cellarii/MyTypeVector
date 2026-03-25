@@ -24,21 +24,6 @@ namespace MyTypeVector
             return $"({x}, {y}, {z})";
         }
 
-        public int getX()
-        {
-            return x;
-        }
-
-        public int getY()
-        {
-            return y;
-        }
-
-        public int getZ()
-        {
-            return z;
-        }
-
         public static Vector operator +(Vector a, Vector b)
         {
             return new Vector((a.x+b.x), (a.y + b.y), (a.z + b.z));
